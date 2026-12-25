@@ -66,15 +66,15 @@ $ cat beyond-code.txt
 
 <!-- Auto-updated daily from https://www.sumonselim.com/rss.xml by .github/workflows/blog-posts.yml -->
 <!-- BLOG-POST-LIST:START -->
-- `2026-10-21` &nbsp; [PHP2Shell: Patch or Mitigate PHP Servers, and the Claude Code Skill That Does It](https://www.sumonselim.com/php2shell-defense-patch-or-mitigate-with-a-claude-code-skill/)
+- `2026-12-25` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 6&rpar;: Verify](https://www.sumonselim.com/pqc-aws-part6-verify/)
 
-- `2026-10-08` &nbsp; [Running a URL Shortener on Cloudflare for $0 &lpar;Part 4&rpar;: Operating It for Free](https://www.sumonselim.com/url-shortener-cloudflare-part4-operating-it-for-zero/)
+- `2026-12-24` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 5&rpar;: Remediate Signatures and PKI](https://www.sumonselim.com/pqc-aws-part5-signatures-and-pki/)
 
-- `2026-10-07` &nbsp; [Running a URL Shortener on Cloudflare for $0 &lpar;Part 3&rpar;: Writes and Abuse on a Free Plan](https://www.sumonselim.com/url-shortener-cloudflare-part3-writes-and-abuse-on-a-free-plan/)
+- `2026-12-23` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 4&rpar;: Remediate Key Exchange](https://www.sumonselim.com/pqc-aws-part4-remediate-key-exchange/)
 
-- `2026-10-05` &nbsp; [Running a URL Shortener on Cloudflare for $0 &lpar;Part 2&rpar;: The Redirect at the Edge](https://www.sumonselim.com/url-shortener-cloudflare-part2-the-redirect-at-the-edge/)
+- `2026-12-22` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 3&rpar;: Prioritize](https://www.sumonselim.com/pqc-aws-part3-prioritize/)
 
-- `2026-10-04` &nbsp; [Running a URL Shortener on Cloudflare for $0 &lpar;Part 1&rpar;: The Architecture](https://www.sumonselim.com/url-shortener-cloudflare-part1-the-architecture/)
+- `2026-12-21` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 2&rpar;: Discover](https://www.sumonselim.com/pqc-aws-part2-discover/)
 <!-- BLOG-POST-LIST:END -->
 
 [all articles →](https://www.sumonselim.com/articles)
