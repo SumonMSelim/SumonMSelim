@@ -66,6 +66,8 @@ $ cat beyond-code.txt
 
 <!-- Auto-updated daily from https://www.sumonselim.com/rss.xml by .github/workflows/blog-posts.yml -->
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-26` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 7&rpar;: The Tool, the Skill, and Lessons](https://www.sumonselim.com/pqc-aws-part7-tool-skill-lessons/)
+
 - `2026-12-25` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 6&rpar;: Verify](https://www.sumonselim.com/pqc-aws-part6-verify/)
 
 - `2026-12-24` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 5&rpar;: Remediate Signatures and PKI](https://www.sumonselim.com/pqc-aws-part5-signatures-and-pki/)
@@ -73,8 +75,6 @@ $ cat beyond-code.txt
 - `2026-12-23` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 4&rpar;: Remediate Key Exchange](https://www.sumonselim.com/pqc-aws-part4-remediate-key-exchange/)
 
 - `2026-12-22` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 3&rpar;: Prioritize](https://www.sumonselim.com/pqc-aws-part3-prioritize/)
-
-- `2026-12-21` &nbsp; [Post-Quantum Readiness on AWS &lpar;Part 2&rpar;: Discover](https://www.sumonselim.com/pqc-aws-part2-discover/)
 <!-- BLOG-POST-LIST:END -->
 
 [all articles →](https://www.sumonselim.com/articles)
